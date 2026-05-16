@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16x16.png">
+    <title>If You Say</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://kit.fontawesome.com/0f6cbf07ec.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header class="navbar_cont">
+            <a href="/" class="navbar_icon">ENHYPEN</a>
+            <div class="navbar_toggle" id="mobile_menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <div class="navbar_menu">
+                    <a href="#home_page" class="menu_item">home</a></li>
+                    <a href="#members_page"class="menu_item">members</a>
+                    <a href="#track_page" class="menu_item">tracklist</a>
+                    <a href="#photo_page" class="menu_item">photobooth</a>
+                    <a href="https://shop.weverse.io/en/shop/USD/artists/10/sales/27311" class="menu_item" id="shop_tag">Shop Now</a>
+            </div>
+    </header>
+
+    <!-- hero page -->
+     <section class="hero_page" id="home_page">
+        <div class="hero_sect">
+
+        <div class="hero_img_cont">
+            <img src="img/hero.png" alt="" class="hero_img">
+        </div>
+
+        <div class="hero_text">
+            <div class="hero_title_cont">
+                <img src="img/title.png" alt="" class="hero_title">
+            </div>
+            <p>Watch the Music Video? Only if you say...</p>
+            <div class="hero_buttons">
+                <a href="https://youtu.be/FPDYeRk2PO8?si=gjjqkJOGnM6fd3Ye" class="en_xo hero_btn en_xo_text">Yes</a>
+                <a href="https://youtu.be/_ywIhBOpjQA?si=F9lxIEOTrEN4PRJ0" class="en_1009 hero_btn en_1009_text">Your Eyes Only</a>
+            </div>
+        </div>
+        </div>
+     </section>
+
+    <!-- members section -->
+     <section class="members_section" id="members_page">
+        <div class="members_cont">
+            <h3 class="mem_title">Meet the Members</h3>
+            <div class="members_cards">
+                <div class="each_mem"
+                data-stage="Heeseung (Former Member)"
+                data-birth="Lee Heeseung &#40이희승&#41"
+                data-bday="October 15, 2001"
+                data-emoji="🦌"
+                data-img="img/hs_id.jpg">
+                    <h4 class="mem_name">Heeseung</h4>
+                    <img src="img/heeseung_card.jpg" alt="" class="mem_img">
+                </div>
+                <div class="each_mem"
+                data-stage="Jay"
+                data-birth="Jay Park"
+                data-bday="April 20, 2002"
+                data-emoji="🐈‍⬛"
+                data-img="img/jy_id.jpg">
+                    <h4 class="mem_name">Jay</h4>
+                    <img src="img/jay_card.jpg" alt="" class="mem_img">
+                </div>
+                <div class="each_mem"
+                data-stage="Jake"
+                data-birth="Jake Sim"
+                data-bday="November 15, 2002"
+                data-emoji="🐺"
+                data-img="img/jk_id.jpg">
+                    <h4 class="mem_name">Jake</h4>
+                    <img src="img/jake_card.jpg" alt="" class="mem_img">
+                </div>
+                <div class="each_mem"
+                data-stage="Sunghoon"
+                data-birth="Park Sunghoon &#40박성훈&#41"
+                data-bday="December 8, 2002"
+                data-emoji="🐧"
+                data-img="img/sh_id.jpg">
+                    <h4 class="mem_name">Sunghoon</h4>
+                    <img src="img/sunghoon_card.jpg" alt="" class="mem_img">
+                </div>
+                <div class="each_mem"
+                data-stage="Sunoo"
+                data-birth="Kim Seonwoo &#40김선우&#41"
+                data-bday="June 24, 2003"
+                data-emoji="🦊"
+                data-img="img/sw_id.jpg">
+                    <h4 class="mem_name">Sunoo</h4>
+                    <img src="img/sunoo_card.jpg" alt="" class="mem_img">
+                </div>
+                <div class="each_mem"
+                data-stage="Jungwon"
+                data-birth="Yang Jungwon &#40양정원&#41"
+                data-bday="February 9, 2004"
+                data-emoji="🐱"
+                data-img="img/jw_id.jpg">
+                    <h4 class="mem_name">Jungwon</h4>
+                    <img src="img/jungwon_card.jpg" alt="" class="mem_img">
+                </div>
+                <div class="each_mem"
+                data-stage="Ni-Ki"
+                data-birth="Nishimura Riki &#40西村 力&#41"
+                data-bday="December 9, 2005"
+                data-emoji="🐥"
+                data-img="img/nk_id.jpg">
+                    <h4 class="mem_name">Ni-KI</h4>
+                    <img src="img/ni_ki_card.jpg" alt="" class="mem_img">
+                </div>
+            </div>
+            <div class="mem_id" id="memID">
+                <div class="id_card">
+                    <span class="close_id">&times;</span>
+
+                    <div class="id_img">
+                        <img id="idImage">
+                    </div>
+
+                    <div class="id_cont">
+                        <div class="info_grid">
+                            <div class="info_row">
+                            <span class="label">Stage Name:</span>
+                            <span class="value" id="stage"></span>
+                            </div>
+                            
+                            <div class="info_row">
+                            <span class="label">Birth Name:</span>
+                            <span class="value" id="birth"></span>
+                            </div>
+
+                            <div class="info_row">
+                            <span class="label">Birthday:</span>
+                            <span class="value" id="bday"></span>
+                            </div>
+
+                            <div class="info_row">
+                            <span class="label">Representative Emoji:</span>
+                            <span class="value" id="emoji"></span>
+                            </div>
+
+                        </div>
+                        <div class="id_ans" id="idAns"></div>
+                    </div>                    
+                </div>
+            </div>
+        </div>
+     </section>
+
+     <!-- track page -->
+     <section class="track_section" id="track_page">
+            <h3 class="track_title">Tracklist</h3>
+        <div class="track_cont">
+            <div class="tracks_display">
+                    <a data-track="3RkSwrsIadAvqVtMp5yhaB" class="track_name">XO &#40Only If You Say Yes&#41</a>
+                    <a data-track="3gYWGRS64XrGSrjD3vvtga" class="track_name">Moonstruck</a>
+                    <a data-track="2DJRPYt6QLeYlU6xzdSW5p" class="track_name">Your Eyes Only</a>
+                    <a data-track="3UIEaJs7OfXpcFSoQhqNC0" class="track_name">Hundred Broken Hearts</a>
+                    <a data-track="3ivdlmTbUSv5JN9W8Tk9V1" class="track_name">Brought the Heat Back</a>
+                    <a data-track="1tLq6MZA5Lqpms4AZ4CcrG" class="track_name">Paranormal</a>
+                    <a data-track="2DPq5UkMuc7eN2NFHjGPNn" class="track_name">Royalty</a>
+                    <a data-track="1dAKL41zeVDP8PiLJDsRQv" class="track_name">Highway 1009</a>
+                    <div class="track_selected"></div>
+            </div>
+            <div class="music_player">
+                    <img src="img/vinyl.png" alt="" class="vinyl_play">
+                    <div class="embed_cont">
+                        <div class="embed_cover"></div>
+                        <iframe data-testid="embed-iframe" 
+                        style="border-radius:12px" 
+                        src="https://open.spotify.com/embed/album/" 
+                        width="100%" height="352" 
+                        frameBorder="0" 
+                        allowfullscreen="" 
+                        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+                        loading="lazy" 
+                        class="track_embed"></iframe>
+                    </div>
+            </div>
+        </div>
+     </section>
+
+     <!-- polaroid wall + photobooth -->
+      <section class="polaroid_section" id="photo_page">
+        <div class="polaroid_wall">
+            <h3 class="pola_title">Polaroid Wall</h3>
+            <div class="picture_section">
+                <div class="photobooth">
+                    <video id="camera" autoplay playsinline></video>
+                    <canvas class="photo_canvas"></canvas>
+                    <div class="flash"></div>
+
+                    <button id="capture_btn">Capture</button>
+                    <audio id="shutterSound" src="img/shutter_audio.mp3"></audio>
+                </div>
+
+                <div class="wall_section">
+                    <div id="pola_carousel" class="carousel_cont">
+
+                            <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+                                <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                        <img src="img/car_img.jpg" class="d-block w-100" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="img/car_img2.jpg" class="d-block w-100" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="img/car_img3.jpg" class="d-block w-100" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="img/car_img4.jpg" class="d-block w-100" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="img/car_img5.jpg" class="d-block w-100" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="img/car_img6.jpg" class="d-block w-100" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="img/car_img7.jpg" class="d-block w-100" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="img/car_img8.jpg" class="d-block w-100" alt="...">
+                                    </div>
+                                </div>
+                                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="visually-hidden">Previous</span>
+                                </button>
+                                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="visually-hidden">Next</span>
+                                </button>
+                            </div>
+
+                            <!-- captured photos -->
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="footer_cont">
+            <div class="footer_main">
+                <h3>ROMANCE: UNTOLD</h3>
+                <div class="footer_line"></div>
+                <p>Interactive fan-made website built by an ENGENE.</p>
+                <a href="" target="_blank" class="twt_directory"><i class="fa-solid fa-heart heart"></i> for ENHYPEN, click for more!</a>
+            </div>
+
+            <div class="footer_socials">
+                <div class="socials">
+                    <h5>ENHYPEN</h5>
+                    <div class="link"><i class="fa-brands fa-youtube fa_icon"></i><a href="https://www.youtube.com/@ENHYPENOFFICIAL" target="_blank">YouTube</a></div>
+                    <div class="link"><i class="fa-brands fa-instagram fa_icon"></i><a href="https://www.instagram.com/enhypen" target="_blank">Instagram</a></div>
+                    <div class="link"><i class="fa-brands fa-square-x-twitter fa_icon"></i><a href="https://x.com/ENHYPEN" target="_blank">X</a></div>
+                    <div class="link"><i class="fa-brands fa-spotify fa_icon"></i><a href="https://open.spotify.com/artist/5t5FqBwTcgKTaWmfEbwQY9?si=936ArDJzStywRF9sOOs05Q" target="_blank">Spotify</a></div>
+                </div>
+                <div class="socials">
+                    <h5>Caitlin Moll</h5>
+                    <div class="link"><i class="fa-brands fa-youtube fa_icon"></i><a href="https://www.youtube.com/@caitothelin" target="_blank">Youtube</a></div>
+                    <div class="link"><i class="fa-brands fa-instagram fa_icon"></i><a href="https://www.instagram.com/haruolinn" target="_blank">Instagram</a></div>
+                    <div class="link"><i class="fa-brands fa-square-x-twitter fa_icon"></i><a href="https://x.com/sjyalways" target="_blank">X</a></div>
+                    <div class="link"><i class="fa-brands fa-tiktok fa_icon"></i><a href="https://www.tiktok.com/@haruolinn" target="_blank">TikTok</a></div>
+                    <div class="link"><i class="fa-brands fa-linkedin fa_icon"></i><a href="https://www.linkedin.com/in/caitlin-moll-2007en27" target="_blank">LinkedIn</a></div>
+                </div>
+            </div>  
+        </div>
+
+            <div class="footer_bottom">
+                <p>2026 Romance: Untold Fan Project | Not affiliated with ENHYPEN or BE:LIFT</p>
+            </div>
+        
+      </section>
+
+      <script src="script.js"></script>
+</body>
+</html>
